@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { EMOTIONS, SETTINGS, SHOTS } from "../src/types.ts";
+import { SFX_NAMES } from "./sfx.ts";
 
 // The episode file format. This is the ONLY thing you need to write to make a new short.
 export const LineSchema = z.object({
@@ -9,7 +10,9 @@ export const LineSchema = z.object({
   reaction: z.enum(EMOTIONS).optional(), // the other baby's face during this line
   shot: z.enum(SHOTS).default("auto"),
   pause: z.number().min(0).max(3).optional(), // seconds of silence after this line
-});
+  sfx: z.enum(SFX_NAMES).optional(), // sound effect as this line starts ("scratch" also stops the music)
+  sfxEnd: z.enum(SFX_NAMES).optional(), // sound effect right after this line (e.g. "boom" on the punchline)
+}).strict(); // unknown keys are errors — catches `{who: boy, text: Leo, hi}` where a comma silently cuts the text
 
 export const EpisodeSchema = z.object({
   title: z.string().min(3).max(90),
@@ -18,7 +21,7 @@ export const EpisodeSchema = z.object({
   lines: z.array(LineSchema).min(2).max(30),
   description: z.string().max(1500).optional(),
   hashtags: z.array(z.string().regex(/^[A-Za-z0-9_]+$/, "hashtags: letters/numbers only, no #")).max(15).default([]),
-  music: z.string().optional(),
+  music: z.string().optional(), // built-in track ("bouncy"), a file in assets/music/, or "none"
   endCard: z.string().max(60).nullable().optional(),
 });
 
@@ -60,8 +63,9 @@ export const StudioConfigSchema = z.object({
     tail: z.number(),
   }),
   characters: z.object({ boy: VoiceSchema, girl: VoiceSchema }),
-  music: z.object({ volume: z.number().min(0).max(1) }),
+  music: z.object({ volume: z.number().min(0).max(1), default: z.string().default("none") }),
   llm: z.object({ ollamaUrl: z.string(), model: z.string() }),
   endCard: z.string().nullable().optional(),
+  channel: z.object({ name: z.string(), handle: z.string(), tagline: z.string().default("") }).optional(),
 });
 export type StudioConfig = z.infer<typeof StudioConfigSchema>;

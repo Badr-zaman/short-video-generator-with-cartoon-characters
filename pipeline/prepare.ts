@@ -5,6 +5,7 @@ import type { CharacterId, EpisodeProps, Shot, TimedLine } from "../src/types.ts
 import { buildLipSync } from "./lipsync.ts";
 import { GENERATED_DIR, MUSIC_DIR, PUBLIC_DIR, ensureDir, loadConfig, slugify } from "./paths.ts";
 import { EpisodeSchema, type Episode } from "./schema.ts";
+import { builtinTrackFile, sfxFile } from "./sfx.ts";
 import { speak } from "./tts.ts";
 import { readWav } from "./wav.ts";
 
@@ -49,6 +50,13 @@ export async function prepareEpisode(file: string): Promise<{ props: EpisodeProp
   const warnings: string[] = [];
 
   const lines: TimedLine[] = [];
+  const sfx: EpisodeProps["sfx"] = [];
+  let musicEndFrame: number | null = null;
+  const addSfx = (name: string, frame: number) => {
+    const file = `sfx-${sfx.length + 1}-${name}.wav`;
+    fs.copyFileSync(sfxFile(name), path.join(outDir, file));
+    sfx.push({ src: `generated/${slug}/${file}`, frame });
+  };
   let cursor = Math.round(cfg.video.leadIn * fps);
   for (const [i, line] of ep.lines.entries()) {
     const who = line.who as CharacterId;
@@ -73,6 +81,9 @@ export async function prepareEpisode(file: string): Promise<{ props: EpisodeProp
       words: sync.words,
       amp: sync.amp,
     });
+    if (line.sfx) addSfx(line.sfx, cursor);
+    if (line.sfx === "scratch" && musicEndFrame === null) musicEndFrame = cursor + Math.round(0.15 * fps);
+    if (line.sfxEnd) addSfx(line.sfxEnd, cursor + durationFrames);
     cursor += durationFrames + Math.round((line.pause ?? cfg.video.gapBetweenLines) * fps);
   }
   const durationInFrames = cursor + Math.round(cfg.video.tail * fps);
@@ -83,12 +94,17 @@ export async function prepareEpisode(file: string): Promise<{ props: EpisodeProp
     warnings.push(`Episode is only ${seconds.toFixed(1)}s (target ${cfg.video.minSeconds}–${cfg.video.maxSeconds}s). Consider adding a line or two.`);
 
   let music: string | null = null;
-  if (ep.music) {
-    const src = path.join(MUSIC_DIR, ep.music);
+  const track = ep.music ?? cfg.music.default;
+  const builtin = builtinTrackFile(track);
+  if (builtin) {
+    fs.copyFileSync(builtin, path.join(outDir, "music.wav"));
+    music = `generated/${slug}/music.wav`;
+  } else if (track !== "none") {
+    const src = path.join(MUSIC_DIR, track);
     if (fs.existsSync(src)) {
       fs.copyFileSync(src, path.join(outDir, `music${path.extname(src)}`));
       music = `generated/${slug}/music${path.extname(src)}`;
-    } else warnings.push(`Music file assets/music/${ep.music} not found — rendering without music.`);
+    } else warnings.push(`Music file assets/music/${track} not found — rendering without music.`);
   }
 
   const props: EpisodeProps = {
@@ -105,6 +121,9 @@ export async function prepareEpisode(file: string): Promise<{ props: EpisodeProp
     lines,
     music,
     musicVolume: cfg.music.volume,
+    musicEndFrame,
+    sfx,
+    watermark: cfg.channel?.handle ?? null,
     endCard: ep.endCard === undefined ? cfg.endCard ?? null : ep.endCard,
   };
   fs.writeFileSync(path.join(outDir, "props.json"), JSON.stringify(props));

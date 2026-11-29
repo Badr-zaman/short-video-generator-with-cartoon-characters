@@ -10,14 +10,18 @@ import { EpisodeSchema } from "./schema.ts";
 
 function writerPrompt(idea: string) {
   const cfg = loadConfig();
-  const example = fs.readFileSync(path.join(ROOT, "episodes", "examples", "rent.yaml"), "utf8");
-  return `You write scripts for 30-55 second comedy shorts starring two one-year-old babies:
-${cfg.characters.boy.name} (who: boy) and ${cfg.characters.girl.name} (who: girl). They talk like tiny adults about grown-up problems.
+  const example = fs.readFileSync(path.join(ROOT, "episodes", "genz-test", "other-babies.yaml"), "utf8");
+  return `You write scripts for 15-20 second comedy shorts starring two one-year-old babies:
+${cfg.characters.boy.name} (who: boy) and ${cfg.characters.girl.name} (who: girl). They are tiny Gen Z commentators exposing their parents
+and real baby life every parent recognises (parent lies, phones, naps, snacks, bedtime, grandma).
 
 Rules:
 - Output ONLY YAML in exactly the format of the example. No prose, no code fences.
-- 8 to 12 lines. Each line under 18 words. Total spoken words 75-115.
-- First line is the hook. Last line is the punchline. Escalate in between.
+- 4 to 7 lines. Each line under 12 words. Total spoken words 25-50. ONE premise, ONE punchline.
+- First line is the hook. Last line is a short savage punchline with Gen Z slang (bro, red flag, cooked, the audacity...).
+- No rent, taxes, emails, meetings or bosses.
+- Put "sfx: scratch" on the line before the reveal, and "shot: zoom" plus "sfxEnd: boom" on the punchline.
+- Write each line in block style with text in double quotes.
 - emotion must be one of: ${EMOTIONS.join(", ")}.
 - Keep it wholesome: no bathing, diapers being changed, danger, or anything unsafe for kids.
 - hashtags: 3-6 words, letters only, no '#'.

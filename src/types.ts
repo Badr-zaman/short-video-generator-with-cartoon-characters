@@ -58,7 +58,10 @@ export type EpisodeProps = {
   lines: TimedLine[];
   music: string | null; // path relative to /public
   musicVolume: number;
+  musicEndFrame: number | null; // music cuts here (record scratch), null = plays to the end
+  sfx: { src: string; frame: number }[]; // sound effects, paths relative to /public
   endCard: string | null;
+  watermark?: string | null; // channel handle, small in the corner
 };
 
 export const SETTINGS = ["nursery", "playroom", "night"] as const;

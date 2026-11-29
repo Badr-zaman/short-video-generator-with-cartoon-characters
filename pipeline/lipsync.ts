@@ -1,4 +1,5 @@
 import { phonemize } from "phonemizer";
+import { fixPronunciation } from "./pronounce.ts";
 import type { MouthCue, Viseme, WordTiming } from "../src/types.ts";
 
 // Lip sync without external binaries.
@@ -83,7 +84,7 @@ export async function buildLipSync(text: string, samples: Float32Array, sr: numb
   const duration = samples.length / sr;
 
   // --- mouth cues ---
-  const ipa = (await phonemize(text, "en-us")).join(" ");
+  const ipa = (await phonemize(fixPronunciation(text), "en-us")).join(" ");
   const tokens = tokenizeIPA(ipa);
   const weighted = tokens.map((t) => ({ t, w: t === " " ? 0.35 : VOWELS.has(t) ? 2.2 : 1 }));
   const totalW = weighted.reduce((s, x) => s + x.w, 0) || 1;

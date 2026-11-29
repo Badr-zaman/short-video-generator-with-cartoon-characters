@@ -1,3 +1,4 @@
+import { fixPronunciation } from "./pronounce.ts";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -52,7 +53,8 @@ async function baselineHz(voice: string): Promise<number> {
 }
 
 /** Speak `text` in the character's voice, return path to a cached WAV (trimmed, normalised). */
-export async function speak(text: string, v: VoiceSettings, emotion: Emotion = "neutral"): Promise<{ file: string; seconds: number }> {
+export async function speak(rawText: string, v: VoiceSettings, emotion: Emotion = "neutral"): Promise<{ file: string; seconds: number }> {
+  const text = fixPronunciation(rawText); // "Hiii" → "Hi" etc.; captions keep the original
   const dir = path.join(CACHE_DIR, "tts");
   ensureDir(dir);
   const keyParts =

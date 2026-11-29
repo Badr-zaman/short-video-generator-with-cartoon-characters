@@ -10,6 +10,23 @@ const outline = (px: number, color = "#111") =>
     return `${(Math.cos(a) * px).toFixed(1)}px ${(Math.sin(a) * px).toFixed(1)}px 0 ${color}`;
   }).join(",");
 
+export const Watermark: React.FC<{ text: string }> = ({ text }) => (
+  <div
+    style={{
+      position: "absolute",
+      top: 120,
+      right: 60,
+      fontFamily: FONT,
+      fontSize: 38,
+      color: "#fff",
+      opacity: 0.75,
+      textShadow: outline(3),
+    }}
+  >
+    ☕ {text}
+  </div>
+);
+
 export const HookCard: React.FC<{ text: string }> = ({ text }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();

@@ -3,7 +3,7 @@ import { ThreeCanvas } from "@remotion/three";
 import React, { useLayoutEffect } from "react";
 import * as THREE from "three";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Captions, EndCard, HookCard } from "./overlay/Overlays";
+import { Captions, EndCard, HookCard, Watermark } from "./overlay/Overlays";
 import { Baby, type BabyPose } from "./scene/Baby";
 import { BABY_SCALE, BABY_X, BABY_Y, cameraFor, type CamState } from "./scene/camera";
 import { EMOTION_STYLE, blink, idleMouth, mixStyles, speakingMouth } from "./scene/face";
@@ -71,6 +71,17 @@ const Scene: React.FC<{ ep: EpisodeProps }> = ({ ep }) => {
   );
 };
 
+/** Music sits under the dialogue: it dips while anyone talks and swells back in the gaps. */
+function musicVolumeAt(ep: EpisodeProps, frame: number) {
+  let duck = 0;
+  for (const l of ep.lines) {
+    const fade = 5;
+    const inside = Math.min(frame - (l.startFrame - fade), l.startFrame + l.durationFrames + fade - frame);
+    duck = Math.max(duck, Math.min(1, Math.max(0, inside / fade)));
+  }
+  return ep.musicVolume * (1 - 0.6 * duck);
+}
+
 export const Short: React.FC<ShortProps> = ({ episode }) => {
   const { width, height } = useVideoConfig();
   if (!episode) {
@@ -86,6 +97,7 @@ export const Short: React.FC<ShortProps> = ({ episode }) => {
       <ThreeCanvas width={width} height={height} camera={{ fov: 50, position: [0, 1.3, 6.9] }} gl={{ antialias: true, preserveDrawingBuffer: true }} dpr={1}>
         <Scene ep={episode} />
       </ThreeCanvas>
+      {episode.watermark && <Watermark text={episode.watermark} />}
       <Captions ep={episode} />
       <HookCard text={episode.hook} />
       {episode.endCard && <EndCard text={episode.endCard} from={last.startFrame + last.durationFrames + 4} />}
@@ -94,7 +106,16 @@ export const Short: React.FC<ShortProps> = ({ episode }) => {
           <Audio src={staticFile(l.audioSrc)} />
         </Sequence>
       ))}
-      {episode.music && <Audio src={staticFile(episode.music)} volume={episode.musicVolume} loop />}
+      {(episode.sfx ?? []).map((s, i) => (
+        <Sequence key={`sfx${i}`} from={s.frame} layout="none">
+          <Audio src={staticFile(s.src)} volume={0.85} />
+        </Sequence>
+      ))}
+      {episode.music && (
+        <Sequence durationInFrames={episode.musicEndFrame ?? episode.durationInFrames} layout="none">
+          <Audio src={staticFile(episode.music)} volume={(f) => musicVolumeAt(episode, f)} loop />
+        </Sequence>
+      )}
     </AbsoluteFill>
   );
 };
