@@ -1,0 +1,30 @@
+title: Mia thinks naps are a scam
+hook: "NAPS ARE A SCAM"
+setting: nursery
+lines:
+  - who: girl
+    emotion: smug
+    text: "Change my mind. Naps are a scam."
+  - who: boy
+    emotion: confused
+    text: "Naps are good for us, Mia."
+  - who: girl
+    emotion: neutral
+    text: "Every time we nap, Mom gets real quiet."
+  - who: boy
+    emotion: neutral
+    text: "Okay…"
+  - who: girl
+    emotion: angry
+    pause: 0.6
+    text: "And when we wake up, the cookies are gone."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    text: "Wait. Every single time?!"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "We're not tired, Leo. She's hungry."
+hashtags: [babies, naptime, momlife, funny]

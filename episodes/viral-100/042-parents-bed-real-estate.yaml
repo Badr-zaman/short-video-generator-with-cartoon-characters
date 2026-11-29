@@ -1,0 +1,28 @@
+title: "Leo claims Dad's spot the second he gets up"
+hook: "DAD LOST HIS SPOT"
+setting: night
+lines:
+  - who: "girl"
+    emotion: "confused"
+    text: "Leo. Why are you in Mom and Dad's bed?"
+  - who: "boy"
+    emotion: "smug"
+    text: "Dad got up for water."
+  - who: "boy"
+    emotion: "smug"
+    pause: 0.6
+    text: "Free real estate."
+  - who: "girl"
+    emotion: "confused"
+    text: "Where's Dad sleeping?"
+  - who: "boy"
+    emotion: "laughing"
+    sfx: "boing"
+    pause: 0.5
+    text: "On the edge. Like a bookmark."
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Dad got ratioed by a baby."
+hashtags: [babies, dadlife, bedtime, funny]

@@ -1,0 +1,28 @@
+title: Leo blows the cover when Dad spells out the park
+hook: "THEY SPELL IT OUT"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "POV. Mom and Dad think we can't spell."
+  - who: boy
+    emotion: neutral
+    text: "Dad just whispered, \"P. A. R. K. later?\""
+  - who: girl
+    emotion: happy
+    pause: 0.5
+    text: "Act natural. Don't react."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    text: "THE PARK?! WE'RE GOING TO THE PARK?!"
+  - who: girl
+    emotion: angry
+    pause: 0.5
+    text: "Leo. You fumbled."
+  - who: girl
+    emotion: sad
+    shot: zoom
+    sfxEnd: boom
+    text: "Now they're gonna spell in French."
+hashtags: [babies, parenting, pov, funny]

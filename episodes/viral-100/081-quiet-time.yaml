@@ -1,0 +1,28 @@
+title: "Mom invented quiet time"
+hook: "QUIET TIME IS A SCAM"
+setting: nursery
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Since I stopped napping, Mom made up quiet time."
+  - who: girl
+    emotion: confused
+    text: "What's quiet time?"
+  - who: boy
+    emotion: neutral
+    pause: 0.5
+    text: "I sit in my room. Quietly."
+  - who: girl
+    emotion: confused
+    text: "And Mom?"
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.5
+    text: "In the closet. With cookies."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "So quiet time is the new nap. For Mom."
+hashtags: [momlife, toddlers, naps, funny]

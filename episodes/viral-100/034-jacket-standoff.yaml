@@ -1,0 +1,27 @@
+title: "Leo refuses to wear a jacket"
+hook: "NO JACKET. NO REGRETS."
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Mom said wear your jacket. I said I'm not cold."
+  - who: girl
+    emotion: confused
+    text: "Leo. You're shaking."
+  - who: boy
+    emotion: happy
+    sfx: ding
+    text: "That's dancing."
+  - who: girl
+    emotion: shocked
+    pause: 0.5
+    text: "Your lips are blue!"
+  - who: boy
+    emotion: smug
+    text: "It's a look."
+  - who: girl
+    emotion: neutral
+    shot: zoom
+    sfxEnd: boom
+    text: "He'd rather freeze than say Mom's right. It's giving Dad."
+hashtags: [toddlers, parenting, winter, funny]

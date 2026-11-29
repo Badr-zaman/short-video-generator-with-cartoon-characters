@@ -1,0 +1,29 @@
+title: Leo's fridge spot went to a coupon
+hook: "MY DRAWING WOULD GO HERE"
+setting: playroom
+lines:
+  - who: boy
+    emotion: sad
+    text: "Mia's drawing is on the fridge."
+  - who: girl
+    emotion: smug
+    text: "It's giving art gallery."
+  - who: boy
+    emotion: sad
+    pause: 0.5
+    text: "And this is where mine would go."
+  - who: girl
+    emotion: confused
+    text: "So what happened?"
+  - who: boy
+    emotion: angry
+    sfx: scratch
+    pause: 0.6
+    text: "Mom put up a pizza coupon instead."
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    reaction: crying
+    sfxEnd: boom
+    text: "Leo. You lost to a coupon."
+hashtags: [babies, momlife, toddlerart, funny]

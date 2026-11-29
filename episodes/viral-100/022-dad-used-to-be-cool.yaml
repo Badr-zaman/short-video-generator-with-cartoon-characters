@@ -1,0 +1,26 @@
+title: Dad before kids versus Dad now
+hook: "DAD BEFORE US"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "Mom showed me old pictures of Dad."
+  - who: boy
+    emotion: happy
+    text: "Was he cool?"
+  - who: girl
+    emotion: laughing
+    text: "Danced all night. Went out every weekend."
+  - who: boy
+    emotion: shocked
+    text: "And now?"
+  - who: girl
+    emotion: neutral
+    pause: 0.6
+    text: "Now he groans when he sits down."
+  - who: boy
+    emotion: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "He fell asleep during OUR cartoon. Bro's cooked."
+hashtags: [babies, dadlife, thenvsnow, funny]

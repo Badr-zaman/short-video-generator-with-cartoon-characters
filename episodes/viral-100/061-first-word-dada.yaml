@@ -1,0 +1,28 @@
+title: Mia's first word is not Mama
+hook: "HER FIRST WORD WAS…"
+setting: nursery
+lines:
+  - who: boy
+    emotion: shocked
+    text: "Mia! You said your first word?"
+  - who: girl
+    emotion: smug
+    text: "Yep."
+  - who: boy
+    emotion: happy
+    text: "Mom must be so happy!"
+  - who: girl
+    emotion: smug
+    sfx: scratch
+    pause: 0.6
+    text: "I said Dada."
+  - who: boy
+    emotion: shocked
+    text: "Mom carried you for nine months!"
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "And I said Dada. Villain era."
+hashtags: [babies, firstword, momlife, funny]

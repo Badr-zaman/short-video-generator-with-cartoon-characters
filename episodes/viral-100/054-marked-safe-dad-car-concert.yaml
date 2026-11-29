@@ -1,0 +1,28 @@
+title: The babies survive Dad singing in the car
+hook: "MARKED SAFE FROM DAD"
+setting: playroom
+lines:
+  - who: girl
+    emotion: shocked
+    text: "Dad sang the whole car ride."
+  - who: boy
+    emotion: sad
+    text: "Same song. Eleven times."
+  - who: girl
+    emotion: angry
+    text: "He went for the high note. He does not have it."
+  - who: boy
+    emotion: crying
+    pause: 0.5
+    text: "I lost a sock to that high note."
+  - who: girl
+    emotion: happy
+    pause: 0.6
+    text: "Marked safe from the car concert."
+  - who: boy
+    emotion: sad
+    shot: zoom
+    reaction: shocked
+    sfxEnd: trombone
+    text: "Don't. He saved the encore for the drive home."
+hashtags: [babies, dadlife, roadtrip, funny]

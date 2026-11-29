@@ -1,0 +1,29 @@
+title: Leo has to hold a sign that says I licked the dog
+hook: "I LICKED THE DOG"
+setting: playroom
+lines:
+  - who: girl
+    emotion: confused
+    text: "Leo, why are you holding a sign?"
+  - who: boy
+    emotion: sad
+    text: "Mom made me. It says I licked the dog."
+  - who: girl
+    emotion: shocked
+    text: "You licked the dog?!"
+  - who: boy
+    emotion: angry
+    pause: 0.6
+    text: "He licked me first!"
+  - who: girl
+    emotion: confused
+    sfx: scratch
+    pause: 0.5
+    text: "So where's the dog's sign?"
+  - who: boy
+    emotion: angry
+    shot: zoom
+    reaction: laughing
+    sfxEnd: boom
+    text: "He got a treat. I got a sign."
+hashtags: [babies, dogsoftiktok, toddlers, funny]

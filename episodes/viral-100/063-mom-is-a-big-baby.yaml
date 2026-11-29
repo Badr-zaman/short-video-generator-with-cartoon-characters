@@ -1,0 +1,28 @@
+title: "Leo realises Mom is Grandma's baby"
+hook: "DEEP QUESTION"
+setting: night
+lines:
+  - who: boy
+    emotion: confused
+    text: "Mia. Deep question. Mom is Grandma's baby, right?"
+  - who: girl
+    emotion: neutral
+    text: "Right."
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "So why doesn't Mom take naps?"
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "Wait. She's been skipping naps for thirty years?"
+  - who: boy
+    emotion: smug
+    text: "No wonder she's cranky."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Mom's just a big baby with car keys."
+hashtags: [babies, momlife, deepthoughts, funny]

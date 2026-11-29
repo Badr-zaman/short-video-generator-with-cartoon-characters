@@ -1,0 +1,28 @@
+title: Leo complains about his terrible roommate
+hook: "MY ROOMMATE IS A RED FLAG"
+setting: nursery
+lines:
+  - who: boy
+    emotion: angry
+    text: "My roommate is a red flag."
+  - who: girl
+    emotion: confused
+    text: "How?"
+  - who: boy
+    emotion: angry
+    text: "Snores. Steals my blanket. Eats crackers off the floor."
+  - who: girl
+    emotion: shocked
+    text: "Ew."
+  - who: boy
+    emotion: crying
+    pause: 0.6
+    text: "And screams for milk at three in the morning!"
+  - who: girl
+    emotion: smug
+    sfx: scratch
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Leo. I'm your roommate. That's you."
+hashtags: [babies, siblings, roommates, funny]

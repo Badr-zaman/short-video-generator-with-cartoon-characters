@@ -1,0 +1,30 @@
+title: Dad says everything is under control while Mom is out
+hook: "DAD'S IN CHARGE"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad says he's got everything under control."
+  - who: girl
+    emotion: confused
+    text: "Then why is the cat wearing my socks?"
+  - who: boy
+    emotion: neutral
+    text: "He put the milk in the cupboard, too."
+  - who: girl
+    emotion: angry
+    text: "And he's calling it a system?"
+  - who: boy
+    emotion: smug
+    text: "He's thriving. Main character energy."
+  - who: girl
+    emotion: sad
+    pause: 0.6
+    text: "Leo. How long has Mom been gone?"
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    shot: zoom
+    sfxEnd: boom
+    text: "Twelve minutes."
+hashtags: [babies, dadlife, thisisfine, funny]

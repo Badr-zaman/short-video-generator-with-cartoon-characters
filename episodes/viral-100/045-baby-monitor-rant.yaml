@@ -1,0 +1,25 @@
+title: "Leo rants about bedtime right into the baby monitor"
+hook: "LEO'S BEDTIME RANT"
+setting: night
+lines:
+  - who: "boy"
+    emotion: "angry"
+    text: "Bedtime at seven? Seven?!"
+  - who: "boy"
+    emotion: "angry"
+    text: "Dad stays up till midnight watching cartoons without us!"
+  - who: "boy"
+    emotion: "angry"
+    text: "Where's the justice? Where's the snack equality?"
+  - who: "girl"
+    emotion: "neutral"
+    pause: 0.6
+    text: "Leo."
+  - who: "girl"
+    emotion: "smug"
+    sfx: "scratch"
+    reaction: "shocked"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Sir, this is the baby monitor."
+hashtags: [babies, bedtime, dadlife, funny]

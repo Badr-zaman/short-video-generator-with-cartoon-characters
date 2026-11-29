@@ -1,0 +1,27 @@
+title: "Leo is devastated that Mom broke his banana in half"
+hook: "MOM BROKE MY BANANA"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "crying"
+    text: "Mom broke my banana in half!"
+  - who: "girl"
+    emotion: "shocked"
+    text: "No. Not the banana."
+  - who: "boy"
+    emotion: "crying"
+    text: "Now it's two bananas! I wanted one!"
+  - who: "girl"
+    emotion: "sad"
+    text: "I feel you. She gave me the blue cup."
+  - who: "boy"
+    emotion: "angry"
+    pause: 0.6
+    text: "And Mom says we're dramatic."
+  - who: "girl"
+    emotion: "smug"
+    sfx: "scratch"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Mom cried at a dog food commercial."
+hashtags: [babies, toddlerlife, momlife, funny]

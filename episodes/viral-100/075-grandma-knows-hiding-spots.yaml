@@ -1,0 +1,27 @@
+title: Grandma is coming over and Mom is hiding the cookies
+hook: "GRANDMA'S COMING!"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Mia! Grandma's coming over!"
+  - who: girl
+    emotion: laughing
+    sfx: boing
+    text: "Cookies for breakfast! No bedtime! Dance break!"
+  - who: boy
+    emotion: confused
+    sfx: scratch
+    pause: 0.5
+    text: "Wait. Mom's hiding all the cookies."
+  - who: girl
+    emotion: smug
+    pause: 0.6
+    text: "Doesn't matter."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Grandma raised Mom. She invented those hiding spots."
+hashtags: [babies, grandma, momlife, funny]

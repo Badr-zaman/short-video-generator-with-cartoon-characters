@@ -1,0 +1,29 @@
+title: Mom's cold coffee cups are everywhere
+hook: "COFFEE. COFFEE EVERYWHERE."
+setting: playroom
+lines:
+  - who: boy
+    emotion: confused
+    text: "Why is there a coffee cup in my toy box?"
+  - who: girl
+    emotion: neutral
+    text: "There's one in the fridge too."
+  - who: boy
+    emotion: shocked
+    text: "And on the stairs. And in my car seat."
+  - who: girl
+    emotion: smug
+    pause: 0.5
+    text: "Coffee. Coffee everywhere."
+  - who: boy
+    emotion: confused
+    sfx: scratch
+    pause: 0.6
+    text: "Has she ever finished one?"
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Never. It's a cold coffee museum."
+hashtags: [babies, momlife, coffee, funny]

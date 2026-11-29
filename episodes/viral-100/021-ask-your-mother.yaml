@@ -1,0 +1,26 @@
+title: Leo's four-step plan to get a cookie
+hook: "MY COOKIE MASTER PLAN"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Step one. Ask Mom for a cookie."
+  - who: girl
+    emotion: neutral
+    text: "She'll say no."
+  - who: boy
+    emotion: smug
+    text: "Step two. Ask Dad."
+  - who: girl
+    emotion: neutral
+    text: "He'll say, \"Ask your mother.\""
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "Step three. Ask Mom again."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Bro. That's step one."
+hashtags: [babies, parenting, askyourmother, funny]

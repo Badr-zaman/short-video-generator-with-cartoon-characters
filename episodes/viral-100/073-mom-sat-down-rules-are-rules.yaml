@@ -1,0 +1,32 @@
+title: Leo ruins Mom's first sit-down meal
+hook: "MOM SAT DOWN"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Shh. Mom finally sat down."
+  - who: boy
+    emotion: happy
+    text: "With a hot plate of food."
+  - who: girl
+    emotion: happy
+    text: "First hot meal in three days."
+  - who: boy
+    emotion: smug
+    pause: 0.6
+    text: "Watch this."
+  - who: boy
+    emotion: crying
+    sfx: scratch
+    text: "Waaaah!"
+  - who: girl
+    emotion: shocked
+    pause: 0.5
+    text: "Leo! Why?!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "She sat down. Rules are rules."
+hashtags: [babies, momlife, toddlers, funny]

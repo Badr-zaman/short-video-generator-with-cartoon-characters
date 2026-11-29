@@ -1,0 +1,27 @@
+title: Dad's brand new bedtime story is the same one
+hook: "A BRAND NEW STORY?"
+setting: night
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad says tonight's a brand new story."
+  - who: girl
+    emotion: smug
+    text: "The one with the sleepy bunny?"
+  - who: boy
+    emotion: neutral
+    text: "Yes, but this one's different."
+  - who: girl
+    emotion: smug
+    pause: 0.6
+    text: "Leo. They're the same picture."
+  - who: boy
+    emotion: confused
+    sfx: scratch
+    text: "Then why was it so short?"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "He skips pages. Bro's speedrunning bedtime."
+hashtags: [babies, dadlife, bedtime, funny]

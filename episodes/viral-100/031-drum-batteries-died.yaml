@@ -1,0 +1,29 @@
+title: "Leo thinks his loud drum died of tiredness"
+hook: "MY DRUM DIED?!"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "smug"
+    text: "Mia, let me explain science."
+  - who: "boy"
+    emotion: "neutral"
+    text: "Loud toys get tired, just like us."
+  - who: "boy"
+    emotion: "smug"
+    text: "That's why my drum died. Right after Mom's headache."
+  - who: "girl"
+    emotion: "neutral"
+    pause: 0.6
+    text: "Leo."
+  - who: "girl"
+    emotion: "smug"
+    sfx: "scratch"
+    reaction: "shocked"
+    pause: 0.4
+    text: "The batteries are in her pocket."
+  - who: "boy"
+    emotion: "shocked"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "My drum didn't die. It got cancelled?!"
+hashtags: [babies, momlife, parentlies, funny]

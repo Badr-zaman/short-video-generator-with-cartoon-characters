@@ -1,0 +1,26 @@
+title: Leo shares his elite five a.m. routine
+hook: "MY FIVE AM ROUTINE"
+setting: nursery
+lines:
+  - who: boy
+    emotion: smug
+    text: "My morning routine. Wake up at five."
+  - who: girl
+    emotion: happy
+    text: "Respect."
+  - who: boy
+    emotion: neutral
+    text: "Scream until Dad wakes up."
+  - who: boy
+    emotion: laughing
+    text: "Watch him make coffee with his eyes closed."
+  - who: girl
+    emotion: confused
+    pause: 0.6
+    text: "And then you work?"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Then I nap. Dad can't. Built different."
+hashtags: [babies, dadlife, grindset, funny]

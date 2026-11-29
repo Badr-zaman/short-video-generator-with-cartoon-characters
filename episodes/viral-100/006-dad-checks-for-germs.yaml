@@ -1,0 +1,28 @@
+title: Dad keeps checking Mia's snacks for germs
+hook: "DAD ATE MY COOKIE"
+setting: playroom
+lines:
+  - who: girl
+    emotion: angry
+    text: "Dad ate my cookie!"
+  - who: boy
+    emotion: neutral
+    text: "He was checking it for germs."
+  - who: girl
+    emotion: angry
+    text: "He ate the whole thing, Leo!"
+  - who: boy
+    emotion: neutral
+    pause: 0.6
+    text: "Must have been a lot of germs."
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    text: "He's checking my fries right now!"
+  - who: boy
+    emotion: smug
+    reaction: angry
+    shot: zoom
+    sfxEnd: boom
+    text: "He gave me one fry. I'm on his side."
+hashtags: [babies, dadlife, snacks, funny]

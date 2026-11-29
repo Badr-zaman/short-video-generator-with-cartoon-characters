@@ -1,0 +1,29 @@
+title: "Dad tries to put a sleeping Mia in the crib"
+hook: "ONE DAD. ONE CRIB."
+setting: night
+lines:
+  - who: boy
+    emotion: neutral
+    text: "In a world. One dad. One sleeping baby. One crib."
+  - who: girl
+    emotion: smug
+    text: "He's lowering me in slow motion."
+  - who: boy
+    emotion: shocked
+    pause: 0.6
+    text: "Ten centimeters. Five. Three."
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.5
+    text: "The floor creaks."
+  - who: boy
+    emotion: laughing
+    pause: 0.4
+    text: "My eyes open."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Mission failed. Dad cried more than me."
+hashtags: [dadlife, bedtime, babies, funny]

@@ -1,0 +1,28 @@
+title: Mia tells Leo the truth about peekaboo
+hook: "THE TRUTH ABOUT PEEKABOO"
+setting: nursery
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Leo. I need to tell you about peekaboo."
+  - who: boy
+    emotion: happy
+    text: "Best game ever. Mom vanishes, then comes back!"
+  - who: girl
+    emotion: sad
+    pause: 0.6
+    text: "She never left. She just covers her face."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.8
+    text: "She was there the whole time?"
+  - who: girl
+    emotion: neutral
+    text: "The whole time, bro."
+  - who: boy
+    emotion: sad
+    shot: zoom
+    sfxEnd: trombone
+    text: "I've been lied to for eight months."
+hashtags: [babies, peekaboo, parentlies, funny]

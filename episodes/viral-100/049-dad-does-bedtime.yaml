@@ -1,0 +1,29 @@
+title: "Dad does bedtime alone"
+hook: "DAD'S DOING BEDTIME"
+setting: night
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Mom's out with her friends. Dad's doing bedtime."
+  - who: boy
+    emotion: confused
+    sfx: crickets
+    pause: 0.6
+    text: "He knows it's at seven... right?"
+  - who: girl
+    emotion: happy
+    text: "He just gave us cake."
+  - who: boy
+    emotion: laughing
+    text: "And put on the dinosaur movie!"
+  - who: girl
+    emotion: smug
+    sfx: scratch
+    pause: 0.4
+    text: "Mom's back in ten minutes."
+  - who: boy
+    emotion: shocked
+    shot: zoom
+    sfxEnd: boom
+    text: "Bro is so cooked."
+hashtags: [dadlife, bedtime, babies, funny]

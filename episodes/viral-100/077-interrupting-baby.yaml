@@ -1,0 +1,30 @@
+title: "Leo's knock-knock joke"
+hook: "KNOCK KNOCK"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Knock knock."
+  - who: girl
+    emotion: neutral
+    text: "Who's there?"
+  - who: boy
+    emotion: smug
+    text: "Interrupting baby."
+  - who: girl
+    emotion: confused
+    text: "Interrupting ba—"
+  - who: boy
+    emotion: crying
+    sfx: scratch
+    pause: 0.5
+    text: "WAAAAH!"
+  - who: girl
+    emotion: confused
+    text: "Leo. That's not a joke."
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "That's every phone call Mom has ever had."
+hashtags: [knockknock, babies, momlife, funny]

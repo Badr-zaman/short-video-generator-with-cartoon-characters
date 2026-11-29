@@ -1,0 +1,28 @@
+title: First baby versus second baby
+hook: "FIRST BABY VS SECOND"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "When I was born, Mom washed my toys every hour."
+  - who: boy
+    emotion: happy
+    text: "And me?"
+  - who: girl
+    emotion: neutral
+    pause: 0.4
+    text: "You ate a cracker off the floor today."
+  - who: boy
+    emotion: confused
+    text: "Mom said five second rule."
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.5
+    text: "Leo. She counted to forty."
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Second baby. Built different."
+hashtags: [babies, siblings, momlife, funny]

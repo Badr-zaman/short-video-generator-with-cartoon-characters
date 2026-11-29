@@ -1,0 +1,27 @@
+title: "Leo's clean-up time strategy"
+hook: "KEEP CALM. IT'S CLEAN UP."
+setting: playroom
+lines:
+  - who: girl
+    emotion: shocked
+    text: "Mom said clean up time!"
+  - who: boy
+    emotion: neutral
+    text: "Keep calm. Lie face down."
+  - who: girl
+    emotion: shocked
+    text: "She's counting! One!"
+  - who: boy
+    emotion: neutral
+    pause: 0.6
+    text: "Don't move. The toys clean themselves."
+  - who: girl
+    emotion: angry
+    sfx: scratch
+    text: "Leo! Mom is cleaning them!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "See? Works every time."
+hashtags: [toddlers, cleanup, momlife, funny]

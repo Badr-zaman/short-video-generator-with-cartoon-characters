@@ -1,0 +1,26 @@
+title: Dad let the babies skip their nap
+hook: "NO NAP TODAY!"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad let us skip our nap today."
+  - who: girl
+    emotion: happy
+    text: "Fun dad era."
+  - who: boy
+    emotion: crying
+    text: "Then I cried because my banana broke."
+  - who: girl
+    emotion: angry
+    text: "I yelled at a sock."
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "Now he's asking why we're like this."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Sir. You did this."
+hashtags: [babies, dadlife, naptime, funny]

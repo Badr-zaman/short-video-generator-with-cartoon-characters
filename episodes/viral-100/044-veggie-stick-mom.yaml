@@ -1,0 +1,32 @@
+title: "Every playdate has that one mom who brings veggie sticks"
+hook: "THAT ONE PLAYDATE MOM"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "neutral"
+    text: "Every playdate has that one mom."
+  - who: "girl"
+    emotion: "confused"
+    text: "Which one?"
+  - who: "boy"
+    emotion: "angry"
+    text: "Brings veggie sticks. Calls them treats."
+  - who: "girl"
+    emotion: "laughing"
+    text: "Says it's basically candy."
+  - who: "boy"
+    emotion: "angry"
+    pause: 0.6
+    text: "Highkey the ick."
+  - who: "girl"
+    emotion: "neutral"
+    sfx: "scratch"
+    pause: 0.5
+    text: "Leo."
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    reaction: "shocked"
+    sfxEnd: "boom"
+    text: "That's our mom."
+hashtags: [babies, momlife, playdate, funny]

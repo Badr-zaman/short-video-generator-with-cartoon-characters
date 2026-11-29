@@ -4,7 +4,7 @@ video:
   fps: 30
   width: 1080
   height: 1920
-  minSeconds: 30        # warn below this
+  minSeconds: 12        # warn below this
   maxSeconds: 55        # hard limit: render refuses above this
   leadIn: 0.4           # silence before the first line (seconds)
   gapBetweenLines: 0.25 # default pause after each line (seconds)
@@ -46,13 +46,20 @@ characters:
       accent: "#e2457a"
 
 music:
-  # Put royalty-free tracks (e.g. YouTube Audio Library) in assets/music/
-  # and reference them by file name in an episode with `music: name.mp3`.
-  volume: 0.12
+  # "bouncy" is built in (synthesized locally). You can also put royalty-free tracks in
+  # assets/music/ and pick one per episode with `music: name.mp3`, or `music: none`.
+  default: bouncy
+  volume: 0.22 # drops to 40% of this while someone is talking
 
 # Optional local LLM for `npm run new -- "idea"` (free, via Ollama).
 llm:
   ollamaUrl: http://localhost:11434
   model: qwen2.5:3b
 
-endCard: "Follow for more baby drama 👶"
+# Channel branding: shown as a small watermark on every video and used in captions/descriptions.
+channel:
+  name: Sippy Cup Tea
+  handle: "@sippycuptea"
+  tagline: "Two babies. Zero filter. All the tea on Mom & Dad."
+
+endCard: "Follow @sippycuptea for more tea ☕"

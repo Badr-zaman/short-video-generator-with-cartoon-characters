@@ -1,0 +1,28 @@
+title: Dad says he knows a shortcut
+hook: "DAD KNOWS A SHORTCUT"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad says he knows a shortcut."
+  - who: girl
+    emotion: neutral
+    text: "Sure, Dad."
+  - who: boy
+    emotion: happy
+    text: "He says we'll be there in five minutes."
+  - who: girl
+    emotion: smug
+    text: "Sure, Dad."
+  - who: boy
+    emotion: confused
+    sfx: scratch
+    pause: 0.6
+    text: "We just passed the same cow three times."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: laughing
+    sfxEnd: boom
+    text: "Sure, Dad. Wave to the cow."
+hashtags: [babies, dadlife, roadtrip, funny]

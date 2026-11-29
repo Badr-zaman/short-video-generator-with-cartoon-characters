@@ -1,0 +1,28 @@
+title: "Mia emptied the container drawer looking for a lid"
+hook: "MIA EMPTIED THE DRAWER"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "shocked"
+    text: "Mia! You emptied the whole container drawer!"
+  - who: "girl"
+    emotion: "smug"
+    text: "I was looking for something."
+  - who: "boy"
+    emotion: "confused"
+    text: "For what?"
+  - who: "girl"
+    emotion: "smug"
+    pause: 0.6
+    text: "A lid that fits."
+  - who: "boy"
+    emotion: "neutral"
+    sfx: "scratch"
+    pause: 0.4
+    text: "Did you find one?"
+  - who: "girl"
+    emotion: "sad"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "No. Mom's been looking since the wedding."
+hashtags: [babies, momlife, kitchen, funny]

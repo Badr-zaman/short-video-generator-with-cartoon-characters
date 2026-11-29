@@ -1,0 +1,27 @@
+title: "Leo insists on feeding himself yogurt"
+hook: "I DO IT MYSELF"
+setting: nursery
+lines:
+  - who: boy
+    emotion: angry
+    text: "Mom tried to feed me my yogurt."
+  - who: girl
+    emotion: neutral
+    text: "And?"
+  - who: boy
+    emotion: smug
+    text: "I said, I do it MYSELF."
+  - who: girl
+    emotion: smug
+    pause: 0.5
+    text: "Bold."
+  - who: boy
+    emotion: sad
+    sfx: boing
+    text: "Now it's in my hair."
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "Behold. The consequences of independence."
+hashtags: [toddlers, yogurt, independence, funny]

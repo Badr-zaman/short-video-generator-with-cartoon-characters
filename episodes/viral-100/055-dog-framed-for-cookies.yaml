@@ -1,0 +1,28 @@
+title: Dad blames the dog for the missing cookies
+hook: "THE DOG IS BEING FRAMED"
+setting: playroom
+lines:
+  - who: boy
+    emotion: sad
+    text: "The cookies are gone. Dad says the dog did it."
+  - who: girl
+    emotion: smug
+    text: "The dog can't open the cupboard."
+  - who: boy
+    emotion: confused
+    text: "The dog can't even reach the cupboard."
+  - who: girl
+    emotion: neutral
+    text: "And the dog doesn't have crumbs in his beard."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.6
+    text: "I'm not saying it was Dad..."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "But it was Dad. Sus."
+hashtags: [babies, dadlife, dogsoftiktok, funny]

@@ -1,0 +1,28 @@
+title: Leo's plan to feed his carrots to the dog
+hook: "CARROTS? NOT MY PROBLEM"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Mom can't make us eat carrots."
+  - who: girl
+    emotion: confused
+    text: "She literally does. Every night."
+  - who: boy
+    emotion: smug
+    pause: 0.5
+    text: "Not if the dog eats them first. Think about it."
+  - who: girl
+    emotion: shocked
+    text: "Leo. That's genius."
+  - who: boy
+    emotion: happy
+    sfx: scratch
+    pause: 0.6
+    text: "One carrot for me, ten for the dog."
+  - who: girl
+    emotion: sad
+    shot: zoom
+    sfxEnd: trombone
+    text: "Mom caught on. Now the dog gets our dessert."
+hashtags: [babies, veggies, dogsoftiktok, funny]

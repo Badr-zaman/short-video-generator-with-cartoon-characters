@@ -1,0 +1,25 @@
+title: "Dad is in charge today and Mia has concerns"
+hook: "DAD'S IN CHARGE?!"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "happy"
+    text: "Mom's out. Dad's in charge today!"
+  - who: "boy"
+    emotion: "happy"
+    text: "He knows our nap time... right?"
+  - who: "girl"
+    emotion: "neutral"
+    sfx: "crickets"
+    pause: 0.6
+    text: "Hmm."
+  - who: "boy"
+    emotion: "confused"
+    pause: 0.5
+    text: "He knows our names... right?"
+  - who: "girl"
+    emotion: "sad"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "He called me Leo. Twice."
+hashtags: [babies, dadlife, dadsincharge, funny]

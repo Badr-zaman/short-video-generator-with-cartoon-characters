@@ -1,0 +1,29 @@
+title: "Dad asked for one bite of Leo's cookie"
+hook: "DAD'S \"ONE BITE\""
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "happy"
+    text: "Dad asked for one bite of my cookie."
+  - who: "girl"
+    emotion: "neutral"
+    text: "One bite."
+  - who: "boy"
+    emotion: "happy"
+    reaction: "smug"
+    text: "He said just a tiny one."
+  - who: "girl"
+    emotion: "confused"
+    pause: 0.6
+    text: "Leo. Where's your cookie?"
+  - who: "boy"
+    emotion: "sad"
+    sfx: "crickets"
+    pause: 0.5
+    text: "He's a big biter."
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Bro got scammed by his own dad."
+hashtags: [babies, dadlife, snacks, funny]

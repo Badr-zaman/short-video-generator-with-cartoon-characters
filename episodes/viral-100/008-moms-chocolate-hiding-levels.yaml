@@ -1,0 +1,24 @@
+title: The levels of Mom hiding her chocolate
+hook: "WHERE MOM EATS CHOCOLATE"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "Mom hiding chocolate. Level one, the pantry."
+  - who: boy
+    emotion: neutral
+    text: "Level two. In the car with the engine running."
+  - who: girl
+    emotion: laughing
+    text: "Level three. Behind the laundry basket."
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "Level four. She says it's spicy."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfx: scratch
+    sfxEnd: boom
+    text: "Mom. We can hear the wrapper."
+hashtags: [babies, momlife, chocolate, funny]

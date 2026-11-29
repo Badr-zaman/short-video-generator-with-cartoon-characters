@@ -1,0 +1,28 @@
+title: "Was that Mom's quiet voice or yelling?"
+hook: "QUIET VOICE OR YELLING?"
+setting: playroom
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Mom used her quiet voice."
+  - who: girl
+    emotion: angry
+    text: "That was yelling."
+  - who: boy
+    emotion: confused
+    text: "It was quiet!"
+  - who: girl
+    emotion: angry
+    pause: 0.5
+    text: "It was quiet yelling!"
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "Is that worse?"
+  - who: girl
+    emotion: neutral
+    shot: zoom
+    sfxEnd: boom
+    text: "Leo. The whisper yell is the final boss."
+hashtags: [momlife, toddlers, debate, funny]

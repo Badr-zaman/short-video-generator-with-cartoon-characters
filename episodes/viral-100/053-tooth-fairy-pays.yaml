@@ -1,0 +1,28 @@
+title: Leo learns the tooth fairy pays for teeth
+hook: "WAIT, TEETH PAY?!"
+setting: nursery
+lines:
+  - who: girl
+    emotion: happy
+    text: "Our cousin lost a tooth and got a shiny coin."
+  - who: boy
+    emotion: shocked
+    text: "Wait. You get paid for teeth?"
+  - who: girl
+    emotion: smug
+    text: "No cap. The tooth fairy pays."
+  - who: boy
+    emotion: happy
+    text: "I've got four teeth coming in right now!"
+  - who: girl
+    emotion: neutral
+    sfx: scratch
+    pause: 0.6
+    text: "Leo. Yours are coming in."
+  - who: boy
+    emotion: crying
+    shot: zoom
+    reaction: laughing
+    sfxEnd: boom
+    text: "So I owe the tooth fairy?!"
+hashtags: [babies, teething, toothfairy, funny]

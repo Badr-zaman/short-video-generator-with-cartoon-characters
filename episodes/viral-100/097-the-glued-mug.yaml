@@ -1,0 +1,28 @@
+title: "Mia knows who broke Mom's mug"
+hook: "I KNOW SOMETHING"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "Leo. I know something."
+  - who: boy
+    emotion: happy
+    text: "Spill."
+  - who: girl
+    emotion: neutral
+    text: "Can't. I'm a vault."
+  - who: boy
+    emotion: confused
+    pause: 0.4
+    text: "Is it about Mom's favorite mug?"
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.5
+    text: "It's not broken! Dad did NOT glue it! He did NOT blame the cat!"
+  - who: girl
+    emotion: sad
+    shot: zoom
+    sfxEnd: boom
+    text: "I'm a terrible vault."
+hashtags: [dadlife, secrets, babies, funny]

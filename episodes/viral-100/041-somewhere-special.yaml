@@ -1,0 +1,29 @@
+title: "Dad's special surprise trip is the hardware store"
+hook: "DAD'S SPECIAL SURPRISE"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "happy"
+    text: "Dad said we're going somewhere special!"
+  - who: "girl"
+    emotion: "happy"
+    text: "The zoo? The park? The beach?"
+  - who: "boy"
+    emotion: "happy"
+    sfx: "whoosh"
+    text: "He said it's his favorite place!"
+  - who: "girl"
+    emotion: "confused"
+    pause: 0.6
+    text: "Wait. His favorite place?"
+  - who: "boy"
+    emotion: "sad"
+    sfx: "scratch"
+    pause: 0.4
+    text: "It's the hardware store."
+  - who: "girl"
+    emotion: "angry"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Three hours in aisle nine. The audacity."
+hashtags: [babies, dadlife, weekend, funny]

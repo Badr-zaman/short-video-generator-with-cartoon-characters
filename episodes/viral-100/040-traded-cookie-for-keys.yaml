@@ -1,0 +1,24 @@
+title: "Leo trades his cookie for Dad's car keys"
+hook: "STONKS"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Big trade today. I gave Dad my cookie."
+  - who: girl
+    emotion: confused
+    text: "For what?"
+  - who: boy
+    emotion: happy
+    sfx: ding
+    pause: 0.5
+    text: "His car keys!"
+  - who: girl
+    emotion: shocked
+    text: "Leo. You can't drive."
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Neither can he now. Stonks."
+hashtags: [babies, dadlife, stonks, funny]

@@ -1,0 +1,27 @@
+title: "Dad's phone wallpaper is his grill"
+hook: "ME AND MY SON"
+setting: playroom
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Mia. Look at Dad's phone background."
+  - who: girl
+    emotion: happy
+    text: "Is it us?"
+  - who: boy
+    emotion: sad
+    pause: 0.6
+    text: "It's the grill."
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    text: "He named it?!"
+  - who: boy
+    emotion: sad
+    text: "Big Mike. He hugs it."
+  - who: girl
+    emotion: angry
+    shot: zoom
+    sfxEnd: boom
+    text: "Big Mike is the favorite child. We're the spin-off."
+hashtags: [dadlife, grill, babies, funny]

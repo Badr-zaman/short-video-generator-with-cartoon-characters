@@ -1,0 +1,28 @@
+title: Mom ran into the store for milk
+hook: "SHE WENT IN FOR MILK"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Mom said she's running in for milk."
+  - who: boy
+    emotion: happy
+    text: "Quick in and out. Love that for her."
+  - who: girl
+    emotion: neutral
+    sfx: crickets
+    pause: 0.6
+    text: "Two hours later."
+  - who: boy
+    emotion: shocked
+    text: "She has a lamp. And a cactus pillow."
+  - who: girl
+    emotion: confused
+    pause: 0.4
+    text: "And the milk?"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Milk was a side quest."
+hashtags: [babies, momlife, expectationvsreality, funny]

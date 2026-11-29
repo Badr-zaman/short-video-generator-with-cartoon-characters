@@ -1,0 +1,31 @@
+title: "Leo refuses his nap like a true villain"
+hook: "LEO REFUSES TO NAP"
+setting: nursery
+lines:
+  - who: "girl"
+    emotion: "happy"
+    text: "Leo! Nap time! Cozy blanket?"
+  - who: "boy"
+    emotion: "angry"
+    text: "No."
+  - who: "girl"
+    emotion: "happy"
+    text: "Warm milk? Soft music?"
+  - who: "boy"
+    emotion: "angry"
+    pause: 0.6
+    text: "No. I'm in my villain era."
+  - who: "girl"
+    emotion: "neutral"
+    text: "Leo?"
+  - who: "boy"
+    emotion: "sad"
+    sfxEnd: "crickets"
+    pause: 0.5
+    text: "I'm not... even... tired..."
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Villain era lasted eleven seconds."
+hashtags: [babies, naptime, villainera, funny]

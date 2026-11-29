@@ -1,0 +1,30 @@
+title: Leo offers Dad a trade at the store
+hook: "TRADE OFFER, DAD"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Trade offer, Dad."
+  - who: girl
+    emotion: confused
+    text: "What are you doing?"
+  - who: boy
+    emotion: smug
+    text: "I receive your phone."
+  - who: girl
+    emotion: neutral
+    text: "And he receives?"
+  - who: boy
+    emotion: happy
+    pause: 0.6
+    text: "Ten minutes of me not screaming in the store."
+  - who: girl
+    emotion: shocked
+    text: "He'll never take that."
+  - who: boy
+    emotion: smug
+    sfx: ding
+    shot: zoom
+    sfxEnd: boom
+    text: "He said yes before I finished. Bro folded."
+hashtags: [babies, dadlife, tradeoffer, funny]

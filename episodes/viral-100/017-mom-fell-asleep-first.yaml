@@ -1,0 +1,27 @@
+title: Leo made Mom fall asleep first at bedtime
+hook: "BEDTIME: I WON"
+setting: night
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Bedtime. Mom said, \"Close your eyes.\""
+  - who: boy
+    emotion: smug
+    text: "I said, \"You first.\""
+  - who: girl
+    emotion: confused
+    text: "And?"
+  - who: boy
+    emotion: happy
+    sfx: crickets
+    pause: 0.6
+    text: "She's snoring in the rocking chair."
+  - who: girl
+    emotion: shocked
+    text: "You out-napped Mom?!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Plus one thousand aura points."
+hashtags: [babies, bedtime, momlife, funny]

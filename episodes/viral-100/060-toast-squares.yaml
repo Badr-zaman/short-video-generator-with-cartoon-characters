@@ -1,0 +1,31 @@
+title: "Mom cut the toast into squares"
+hook: "SHE CUT IT WRONG"
+setting: nursery
+lines:
+  - who: boy
+    emotion: neutral
+    text: "So Mom made toast."
+  - who: girl
+    emotion: happy
+    text: "Nice."
+  - who: boy
+    emotion: happy
+    text: "With butter. My favorite."
+  - who: boy
+    emotion: sad
+    pause: 0.7
+    text: "And then she cut it..."
+  - who: boy
+    emotion: angry
+    sfx: scratch
+    pause: 0.4
+    text: "INTO SQUARES!"
+  - who: girl
+    emotion: confused
+    text: "Leo. You asked for squares."
+  - who: boy
+    emotion: angry
+    shot: zoom
+    sfxEnd: boom
+    text: "I changed my mind! In my head! She should KNOW!"
+hashtags: [toddlers, toast, momlife, funny]

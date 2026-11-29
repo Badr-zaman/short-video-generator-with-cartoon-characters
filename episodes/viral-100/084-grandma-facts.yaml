@@ -1,0 +1,26 @@
+title: Legendary facts about Grandma
+hook: "GRANDMA FACTS"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Fact. Grandma has never said no."
+  - who: girl
+    emotion: happy
+    text: "Fact. Her one cookie means six cookies."
+  - who: boy
+    emotion: laughing
+    text: "Fact. Bedtime at Grandma's is whenever."
+  - who: girl
+    emotion: shocked
+    text: "No cap, she gave me cake for breakfast."
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "And when Mom asks?"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "\"Don't tell your mother.\""
+hashtags: [babies, grandma, spoiled, funny]

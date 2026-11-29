@@ -1,0 +1,27 @@
+title: "Leo stalls bedtime with deep questions"
+hook: "LET HIM COOK"
+setting: night
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Bedtime. Dad turns off the light."
+  - who: boy
+    emotion: confused
+    text: "Dad? Where does the moon go in the day?"
+  - who: girl
+    emotion: smug
+    text: "He sat back down."
+  - who: boy
+    emotion: confused
+    text: "Do fish get thirsty? Why is water wet?"
+  - who: girl
+    emotion: laughing
+    sfx: ding
+    pause: 0.5
+    text: "It's been an hour."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Raising my sippy cup. Let him cook."
+hashtags: [bedtime, toddlers, dadlife, funny]

@@ -1,0 +1,24 @@
+title: Mom disguised broccoli as a dinosaur nugget
+hook: "DINO NUGGETS?!"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Mom made dinosaur nuggets!"
+  - who: girl
+    emotion: confused
+    text: "Leo. Look closer."
+  - who: boy
+    emotion: happy
+    text: "It's a dinosaur. A green one."
+  - who: girl
+    emotion: smug
+    pause: 0.6
+    text: "It's broccoli. In a nugget costume."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    shot: zoom
+    sfxEnd: boom
+    text: "Mom catfished me with a vegetable?!"
+hashtags: [babies, momlife, veggies, funny]

@@ -1,0 +1,24 @@
+title: "The council rules on the dinosaur costume"
+hook: "THE COUNCIL HAS RULED"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "The council is in session."
+  - who: girl
+    emotion: neutral
+    text: "Leo wants to wear his dinosaur costume. To the store."
+  - who: boy
+    emotion: happy
+    text: "Teddy votes yes. Bunny votes yes."
+  - who: girl
+    emotion: shocked
+    pause: 0.6
+    sfx: scratch
+    text: "Mom said absolutely not."
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Mom is not on the council."
+hashtags: [toddlers, council, momlife, funny]
