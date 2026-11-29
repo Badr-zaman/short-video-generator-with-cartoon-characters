@@ -1,0 +1,28 @@
+title: Leo rejects the new toy and picks the box
+hook: "NEW TOY? REJECTED."
+setting: playroom
+lines:
+  - who: girl
+    emotion: happy
+    text: "Mom bought you a brand new robot."
+  - who: boy
+    emotion: neutral
+    reaction: shocked
+    text: "Pass."
+  - who: girl
+    emotion: confused
+    text: "Then what do you want?"
+  - who: boy
+    emotion: happy
+    pause: 0.6
+    text: "The box it came in."
+  - who: girl
+    emotion: angry
+    sfx: scratch
+    text: "She stood in line for an hour, Leo!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "The box understood the assignment."
+hashtags: [babies, momlife, toddlers, funny]

@@ -1,0 +1,29 @@
+title: Dad's peekaboo is treated like a blockbuster
+hook: "ABSOLUTE CINEMA"
+setting: nursery
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Dad covered his face."
+  - who: girl
+    emotion: shocked
+    text: "He was gone. Just gone."
+  - who: boy
+    emotion: crying
+    pause: 0.5
+    text: "I thought we'd lost him forever."
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.6
+    text: "Then he opened his hands."
+  - who: boy
+    emotion: happy
+    text: "Peekaboo!"
+  - who: girl
+    emotion: crying
+    shot: zoom
+    reaction: laughing
+    sfxEnd: boom
+    text: "Absolute cinema. Forty times today. Still ate."
+hashtags: [babies, peekaboo, dadlife, funny]

@@ -1,0 +1,26 @@
+title: Mom's face just disappeared
+hook: "MOM DISAPPEARED?!"
+setting: playroom
+lines:
+  - who: boy
+    emotion: shocked
+    text: Mia! Mom's face just disappeared!
+  - who: girl
+    emotion: smug
+    text: Relax. She's hiding behind her hands.
+  - who: boy
+    emotion: shocked
+    shot: zoom
+    pause: 0.6
+    text: She can do that?!
+  - who: girl
+    emotion: neutral
+    text: Leo, she does it every day. It's called peekaboo.
+  - who: boy
+    emotion: angry
+    text: Every day? And every day I panic!
+  - who: girl
+    emotion: laughing
+    reaction: angry
+    text: I know. It's my favorite show.
+hashtags: [babies, peekaboo, parenting, funny]

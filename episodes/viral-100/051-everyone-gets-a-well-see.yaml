@@ -1,0 +1,26 @@
+title: Mom hands out we'll see to everyone
+hook: "EVERYBODY GETS A WE'LL SEE"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "I asked Mom for a cookie. She said \"we'll see.\""
+  - who: girl
+    emotion: smug
+    text: "I asked for the park. \"We'll see.\""
+  - who: girl
+    emotion: shocked
+    pause: 0.5
+    text: "Even the dog got a \"we'll see.\""
+  - who: boy
+    emotion: angry
+    sfx: scratch
+    pause: 0.6
+    text: "So when do we see?!"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Bro. We'll see is just no in a trench coat."
+hashtags: [babies, momlife, parenting, funny]

@@ -1,0 +1,31 @@
+title: Dad asks the AI who is more tired and loses
+hook: "DAD ASKED THE AI"
+setting: playroom
+lines:
+  - who: girl
+    emotion: happy
+    text: "Mom and Dad argued about who's more tired."
+  - who: boy
+    emotion: smug
+    text: "So Dad asked the AI."
+  - who: girl
+    emotion: confused
+    text: "What did it say?"
+  - who: boy
+    emotion: laughing
+    pause: 0.6
+    text: "It said, \"Mom. By a lot.\""
+  - who: girl
+    emotion: shocked
+    text: "What did Dad do?"
+  - who: boy
+    emotion: neutral
+    sfx: scratch
+    pause: 0.4
+    text: "Said it was broken. Unplugged it."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Even the robot is team Mom."
+hashtags: [babies, parentlife, teammom, funny]

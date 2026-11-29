@@ -1,0 +1,26 @@
+title: Leo's dad joke turns into a confession
+hook: "A BABY WALKS INTO…"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad's joke. A baby walks into a bar."
+  - who: girl
+    emotion: smug
+    text: "We can't walk, bro."
+  - who: boy
+    emotion: angry
+    text: "Fine! A baby crawls into the dog's bed."
+  - who: girl
+    emotion: confused
+    pause: 0.6
+    text: "And then?"
+  - who: boy
+    emotion: neutral
+    text: "And now the dog sleeps in the crib."
+  - who: girl
+    emotion: shocked
+    shot: zoom
+    sfxEnd: boom
+    text: "That's not a joke. That's a confession."
+hashtags: [babies, dadjokes, dog, funny]

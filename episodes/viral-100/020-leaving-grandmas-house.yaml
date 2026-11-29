@@ -1,0 +1,26 @@
+title: You can't just leave Grandma's house
+hook: "LEAVING GRANDMA'S"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Dad says we're leaving Grandma's now."
+  - who: boy
+    emotion: smug
+    text: "One does not simply leave Grandma's."
+  - who: boy
+    emotion: neutral
+    text: "First, the hug at the door."
+  - who: girl
+    emotion: neutral
+    text: "Then the hug at the car."
+  - who: boy
+    emotion: laughing
+    pause: 0.5
+    text: "Then she runs back for leftovers."
+  - who: girl
+    emotion: shocked
+    shot: zoom
+    sfxEnd: boom
+    text: "Two hours later. Still in the driveway."
+hashtags: [babies, grandma, familylife, funny]

@@ -1,0 +1,31 @@
+title: "Leo catches Dad eating cake at midnight"
+hook: "WHAT I SAW AT MIDNIGHT"
+setting: night
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Story time. Last night, I woke up. It was dark."
+  - who: girl
+    emotion: shocked
+    text: "Oh no."
+  - who: boy
+    emotion: neutral
+    pause: 0.6
+    text: "I crawled to the kitchen. I heard chewing."
+  - who: girl
+    emotion: shocked
+    text: "A monster?!"
+  - who: boy
+    emotion: smug
+    sfx: scratch
+    pause: 0.5
+    text: "Dad. Eating my birthday cake. With his hands."
+  - who: girl
+    emotion: confused
+    text: "What did you do?"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "We looked at each other. Agreed. This never happened."
+hashtags: [dadlife, cake, babies, funny]

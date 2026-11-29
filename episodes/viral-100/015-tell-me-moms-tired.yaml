@@ -1,0 +1,23 @@
+title: Tell me Mom is tired without telling me
+hook: "MOM IS TIRED"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "Tell me Mom's tired without telling me."
+  - who: boy
+    emotion: neutral
+    text: "Her coffee's been in the microwave since breakfast."
+  - who: girl
+    emotion: laughing
+    text: "No cap, she answered the TV remote."
+  - who: boy
+    emotion: confused
+    pause: 0.6
+    text: "She's looking for her glasses. On her head."
+  - who: girl
+    emotion: shocked
+    shot: zoom
+    sfxEnd: boom
+    text: "She just rocked the laundry basket to sleep."
+hashtags: [babies, momlife, tiredmom, funny]

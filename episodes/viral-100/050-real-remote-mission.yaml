@@ -1,0 +1,27 @@
+title: "Leo keeps crawling for the real remote and Mom keeps pulling him back"
+hook: "THE REMOTE MISSION"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "happy"
+    text: "Almost there. The real remote."
+  - who: "girl"
+    emotion: "neutral"
+    text: "Mom gave you a toy remote."
+  - who: "boy"
+    emotion: "angry"
+    text: "The toy remote is for NPCs."
+  - who: "girl"
+    emotion: "shocked"
+    sfx: "whoosh"
+    text: "Leo! Mom's coming!"
+  - who: "boy"
+    emotion: "crying"
+    pause: 0.6
+    text: "She dragged me back! Again!"
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Lowkey, you're her cardio."
+hashtags: [babies, momlife, toddlerlife, funny]

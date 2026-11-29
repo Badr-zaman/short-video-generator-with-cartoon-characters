@@ -1,0 +1,28 @@
+title: "Dad built the crib without the instructions"
+hook: "DAD SKIPPED THE INSTRUCTIONS"
+setting: nursery
+lines:
+  - who: "girl"
+    emotion: "neutral"
+    text: "Dad had two choices. Read the crib instructions."
+  - who: "boy"
+    emotion: "smug"
+    text: "Or build it on vibes."
+  - who: "girl"
+    emotion: "smug"
+    pause: 0.5
+    text: "He chose vibes. Seven hours."
+  - who: "boy"
+    emotion: "confused"
+    sfx: "boing"
+    text: "So why are there pieces left over?"
+  - who: "girl"
+    emotion: "neutral"
+    pause: 0.6
+    text: "He says those are bonus pieces."
+  - who: "boy"
+    emotion: "shocked"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Bonus pieces?! Bro is delulu."
+hashtags: [babies, dadlife, diy, funny]

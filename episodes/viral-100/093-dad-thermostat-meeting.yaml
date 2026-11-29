@@ -1,0 +1,31 @@
+title: Dad calls a family meeting about the thermostat
+hook: "FAMILY MEETING!"
+setting: playroom
+lines:
+  - who: boy
+    emotion: shocked
+    text: "Dad called a family meeting."
+  - who: girl
+    emotion: happy
+    text: "Is it a puppy?!"
+  - who: boy
+    emotion: neutral
+    text: "No."
+  - who: girl
+    emotion: happy
+    text: "A trip to the zoo?"
+  - who: boy
+    emotion: sad
+    pause: 0.6
+    text: "It was about who touched the thermostat."
+  - who: girl
+    emotion: angry
+    sfx: scratch
+    pause: 0.4
+    text: "I can't even reach the thermostat!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "That meeting could've been a sticky note."
+hashtags: [babies, dadlife, familymeeting, funny]

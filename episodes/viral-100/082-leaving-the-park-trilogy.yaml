@@ -1,0 +1,24 @@
+title: "Leaving the park, the trilogy"
+hook: "COMING SOON: THE PARK"
+setting: playroom
+lines:
+  - who: boy
+    emotion: smug
+    text: "Coming soon. One More Slide."
+  - who: girl
+    emotion: happy
+    text: "Starring Leo."
+  - who: boy
+    emotion: smug
+    text: "The sequel. One More Slide Two. Mom Counts To Three."
+  - who: girl
+    emotion: shocked
+    pause: 0.6
+    sfx: whoosh
+    text: "And the finale?"
+  - who: boy
+    emotion: crying
+    shot: zoom
+    sfxEnd: boom
+    text: "Carried Out Like A Sack Of Potatoes."
+hashtags: [toddlers, park, momlife, funny]

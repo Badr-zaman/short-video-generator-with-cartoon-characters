@@ -1,0 +1,27 @@
+title: "How long is a Mom minute?"
+hook: "HOW LONG IS ONE MINUTE?"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Mom said she'll play with me in one minute."
+  - who: girl
+    emotion: neutral
+    text: "Mom minute or real minute?"
+  - who: boy
+    emotion: confused
+    text: "There's a difference?"
+  - who: girl
+    emotion: neutral
+    pause: 0.4
+    text: "A real minute is sixty seconds."
+  - who: boy
+    emotion: confused
+    pause: 0.5
+    text: "And a Mom minute?"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Two cartoons, one phone call, and a coffee she forgets."
+hashtags: [momlife, toddlers, waiting, funny]

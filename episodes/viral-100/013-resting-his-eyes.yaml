@@ -1,0 +1,27 @@
+title: Dad is just resting his eyes
+hook: "\"JUST RESTING MY EYES\""
+setting: playroom
+lines:
+  - who: boy
+    emotion: neutral
+    text: "Dad's not sleeping. He's \"resting his eyes.\""
+  - who: girl
+    emotion: laughing
+    text: "\"Oooh, I'm just resting my eyes.\""
+  - who: boy
+    emotion: angry
+    text: "I yelled \"Dada\" ten times. Nothing."
+  - who: girl
+    emotion: neutral
+    sfx: ding
+    pause: 0.6
+    text: "Then Mom opened a bag of chips."
+  - who: boy
+    emotion: shocked
+    text: "He was in the kitchen in one second!"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Bro was never asleep."
+hashtags: [babies, dadlife, restingmyeyes, funny]

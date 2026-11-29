@@ -1,0 +1,25 @@
+title: Mia drops Mom the second Grandma shows up
+hook: "LOYAL TO MOM?"
+setting: playroom
+lines:
+  - who: girl
+    emotion: happy
+    text: "Mom is my bestie forever. No cap."
+  - who: boy
+    emotion: neutral
+    sfx: ding
+    text: "Grandma's at the door."
+  - who: girl
+    emotion: smug
+    text: "Don't care. I said what I said."
+  - who: boy
+    emotion: smug
+    pause: 0.6
+    text: "She brought cookies."
+  - who: girl
+    emotion: shocked
+    reaction: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "Mom who?"
+hashtags: [babies, grandma, momlife, funny]

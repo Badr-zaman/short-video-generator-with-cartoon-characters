@@ -1,0 +1,32 @@
+title: Mom got caught watching other babies
+hook: "MOM HAS OTHER BABIES?!"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: Mom says screens are bad for us.
+  - who: boy
+    emotion: confused
+    text: Then why has she been on her phone all day?
+  - who: girl
+    emotion: smug
+    text: She's "just checking one thing."
+  - who: boy
+    emotion: angry
+    pause: 0.6
+    text: For three hours?!
+  - who: girl
+    emotion: sad
+    pause: 0.4
+    text: Leo. She's watching videos of other babies.
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: Other babies?! We're right here!
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: Caught in four K.
+hashtags: [babies, momlife, caughtin4k, funny]

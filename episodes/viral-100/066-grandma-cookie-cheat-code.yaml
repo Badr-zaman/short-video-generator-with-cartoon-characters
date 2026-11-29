@@ -1,0 +1,29 @@
+title: Leo uses baby talk to get cookies from Grandma
+hook: "BABY VOICE CHEAT CODE"
+setting: playroom
+lines:
+  - who: girl
+    emotion: confused
+    text: "Why are you talking weird to Grandma?"
+  - who: boy
+    emotion: smug
+    text: "Watch and learn."
+  - who: boy
+    emotion: happy
+    pause: 0.5
+    text: "Gwamma... me has cookie? Pwease?"
+  - who: girl
+    emotion: shocked
+    sfx: ding
+    text: "She gave you three cookies!"
+  - who: girl
+    emotion: angry
+    pause: 0.6
+    text: "You can literally say whole sentences!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Grammar is for people without cookies."
+hashtags: [babies, grandma, rizz, funny]

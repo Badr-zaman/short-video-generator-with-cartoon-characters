@@ -1,0 +1,29 @@
+title: The babies investigate the missing singing toy
+hook: "WHO TOOK MY DUCK?"
+setting: playroom
+lines:
+  - who: boy
+    emotion: sad
+    text: "My singing duck is gone."
+  - who: girl
+    emotion: confused
+    text: "Sus. Who hates that song the most?"
+  - who: boy
+    emotion: confused
+    pause: 0.5
+    text: "The dog?"
+  - who: girl
+    emotion: smug
+    text: "Think bigger."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.6
+    text: "Mom? She said it ran out of batteries!"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: angry
+    sfxEnd: boom
+    text: "Then why is the top cupboard singing?"
+hashtags: [babies, momlife, toys, funny]

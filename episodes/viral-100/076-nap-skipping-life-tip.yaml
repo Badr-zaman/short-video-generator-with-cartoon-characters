@@ -1,0 +1,28 @@
+title: Leo shares his genius trick for skipping naps
+hook: "LIFE COACH LEO"
+setting: nursery
+lines:
+  - who: boy
+    emotion: smug
+    text: "Life tip. Want to skip naptime?"
+  - who: girl
+    emotion: happy
+    text: "Teach me."
+  - who: boy
+    emotion: neutral
+    text: "Close your eyes. Stay real still. They leave you alone."
+  - who: girl
+    emotion: confused
+    pause: 0.6
+    text: "Leo. That's just a nap."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "Wait. I've been napping every day?"
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "Bro fell for his own trick."
+hashtags: [babies, naptime, lifehack, funny]

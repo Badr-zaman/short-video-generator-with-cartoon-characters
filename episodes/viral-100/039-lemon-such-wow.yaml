@@ -1,0 +1,28 @@
+title: "Dad gave Leo a lemon"
+hook: "SUCH CANDY. VERY LIE."
+setting: nursery
+lines:
+  - who: boy
+    emotion: happy
+    text: "Dad gave me a yellow candy!"
+  - who: girl
+    emotion: neutral
+    text: "Leo. That's a lemon."
+  - who: boy
+    emotion: happy
+    pause: 0.6
+    text: "Such yellow. Very sweet. Wow."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "Much sour! Very betrayal!"
+  - who: girl
+    emotion: smug
+    text: "And he's filming you."
+  - who: boy
+    emotion: crying
+    shot: zoom
+    sfxEnd: boom
+    text: "Dad got a hundred likes. I got trust issues."
+hashtags: [babies, lemon, dadlife, funny]

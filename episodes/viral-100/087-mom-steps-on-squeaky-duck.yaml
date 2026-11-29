@@ -1,0 +1,28 @@
+title: Mom almost escapes the nursery after bedtime
+hook: "SHE ALMOST MADE IT"
+setting: night
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Shh. Mom thinks we're asleep."
+  - who: boy
+    emotion: smug
+    text: "She's tiptoeing out. Three more steps."
+  - who: girl
+    emotion: happy
+    text: "Two more steps."
+  - who: boy
+    emotion: shocked
+    pause: 0.6
+    text: "Wait. The squeaky duck is right there."
+  - who: girl
+    emotion: shocked
+    sfx: boing
+    pause: 0.4
+    text: "She stepped on it."
+  - who: boy
+    emotion: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "Bedtime's cooked. We're up till midnight."
+hashtags: [babies, bedtime, momlife, funny]

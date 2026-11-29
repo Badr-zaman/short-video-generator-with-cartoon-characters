@@ -1,0 +1,27 @@
+title: Dad was waiting all day for his joke
+hook: "NOBODY: DAD:"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Quiet dinner. Nobody said anything."
+  - who: boy
+    emotion: happy
+    text: "Then I said, \"I'm hungry.\""
+  - who: girl
+    emotion: shocked
+    sfx: crickets
+    pause: 0.6
+    text: "And Dad put his fork down."
+  - who: boy
+    emotion: angry
+    text: "\"Hi hungry, I'm Dad.\""
+  - who: girl
+    emotion: sad
+    text: "He's been holding that since breakfast."
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Bro set a trap for a baby."
+hashtags: [babies, dadjokes, dadlife, funny]

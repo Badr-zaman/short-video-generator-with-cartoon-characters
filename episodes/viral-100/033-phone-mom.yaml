@@ -1,0 +1,27 @@
+title: "Mom's yelling voice turns sweet the second the phone rings"
+hook: "WHO IS PHONE MOM?"
+setting: playroom
+lines:
+  - who: "girl"
+    emotion: "neutral"
+    text: "Mom, eight a.m."
+  - who: "girl"
+    emotion: "angry"
+    text: "\"Shoes! On! Now!\""
+  - who: "boy"
+    emotion: "neutral"
+    text: "Then the phone rang."
+  - who: "girl"
+    emotion: "happy"
+    text: "\"Hiii! We're having the loveliest morning!\""
+  - who: "boy"
+    emotion: "confused"
+    sfx: "scratch"
+    pause: 0.6
+    text: "Who was that woman?"
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Phone Mom. We've never met her."
+hashtags: [babies, momlife, phonevoice, funny]

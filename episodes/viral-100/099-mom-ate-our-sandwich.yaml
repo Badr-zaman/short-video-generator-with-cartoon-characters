@@ -1,0 +1,32 @@
+title: Mom finally ate a whole sandwich, and it was ours
+hook: "MOM ATE A WHOLE SANDWICH"
+setting: playroom
+lines:
+  - who: girl
+    emotion: happy
+    text: "Big news. Mom ate a whole sandwich today."
+  - who: boy
+    emotion: shocked
+    text: "Sitting down?!"
+  - who: girl
+    emotion: laughing
+    text: "Sitting down. Every bite. Nobody stole any."
+  - who: boy
+    emotion: happy
+    sfx: ding
+    text: "Small win! Certified!"
+  - who: girl
+    emotion: confused
+    pause: 0.6
+    text: "Wait. Where's our lunch?"
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "Mom. That was our sandwich."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Mom ate. Literally."
+hashtags: [babies, momlife, snacks, funny]

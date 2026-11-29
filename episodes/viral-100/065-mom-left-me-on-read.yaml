@@ -1,0 +1,33 @@
+title: Leo panics when Mom leaves the room
+hook: "SHE LEFT FOR FOUR SECONDS"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Mom went to the kitchen."
+  - who: boy
+    emotion: sad
+    pause: 0.4
+    text: "She's been gone a while."
+  - who: girl
+    emotion: confused
+    text: "Four seconds."
+  - who: boy
+    emotion: crying
+    pause: 0.5
+    text: "Four seconds?! Does she even love us?"
+  - who: girl
+    emotion: neutral
+    text: "She's getting your bottle."
+  - who: boy
+    emotion: crying
+    sfx: scratch
+    pause: 0.6
+    text: "She left me on read, Mia."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    reaction: shocked
+    sfxEnd: boom
+    text: "Bro. You can't read."
+hashtags: [babies, momlife, clingy, funny]

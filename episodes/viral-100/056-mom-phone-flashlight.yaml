@@ -1,0 +1,28 @@
+title: Mom blames the babies for losing her phone
+hook: "WHO TOOK MOM'S PHONE?"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Mom's yelling. Someone took her phone."
+  - who: boy
+    emotion: shocked
+    text: "Not me. I don't even have pockets."
+  - who: girl
+    emotion: confused
+    text: "She's checking under the couch."
+  - who: boy
+    emotion: angry
+    text: "Now she's looking at us!"
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.6
+    text: "Leo. She's using her phone as a flashlight."
+  - who: boy
+    emotion: angry
+    shot: zoom
+    reaction: laughing
+    sfxEnd: boom
+    text: "And she blamed us. The audacity."
+hashtags: [babies, momlife, phone, funny]

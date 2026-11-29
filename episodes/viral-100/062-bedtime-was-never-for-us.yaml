@@ -1,0 +1,29 @@
+title: The babies learn why bedtime is so early
+hook: "THEY PARTIED WITHOUT US"
+setting: night
+lines:
+  - who: boy
+    emotion: sad
+    text: "Mom and Dad had a movie night."
+  - who: girl
+    emotion: shocked
+    text: "With popcorn?"
+  - who: boy
+    emotion: sad
+    text: "Popcorn. Blankets. The big couch."
+  - who: girl
+    emotion: angry
+    pause: 0.5
+    text: "Where were we?"
+  - who: boy
+    emotion: crying
+    sfx: scratch
+    pause: 0.6
+    text: "In bed. At seven. On purpose."
+  - who: girl
+    emotion: shocked
+    shot: zoom
+    reaction: crying
+    sfxEnd: boom
+    text: "Leo. Bedtime was never for us."
+hashtags: [babies, bedtime, parenting, funny]

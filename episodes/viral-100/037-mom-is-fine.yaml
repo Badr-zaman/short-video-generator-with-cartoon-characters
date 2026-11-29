@@ -1,0 +1,28 @@
+title: "Mom says she's fine and the babies know what that means"
+hook: "MOM SAYS SHE'S FINE"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "happy"
+    text: "Good news. Mom says she's fine."
+  - who: "girl"
+    emotion: "confused"
+    text: "Then why is she cleaning so loud?"
+  - who: "boy"
+    emotion: "neutral"
+    text: "She smiled when Dad forgot the trash."
+  - who: "girl"
+    emotion: "shocked"
+    pause: 0.6
+    text: "Leo. Did she say it's fine too?"
+  - who: "boy"
+    emotion: "neutral"
+    sfx: "scratch"
+    pause: 0.5
+    text: "Twice."
+  - who: "girl"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Dad is so cooked."
+hashtags: [babies, momlife, imfine, funny]

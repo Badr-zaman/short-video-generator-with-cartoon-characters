@@ -1,0 +1,27 @@
+title: "Leo only naps in the car five minutes from home"
+hook: "THE CAR NAP TRAP"
+setting: nursery
+lines:
+  - who: "boy"
+    emotion: "smug"
+    text: "I don't always nap."
+  - who: "boy"
+    emotion: "smug"
+    text: "But when I do, it's in the car. Five minutes from home."
+  - who: "girl"
+    emotion: "laughing"
+    text: "And when Mom carries you inside?"
+  - who: "boy"
+    emotion: "happy"
+    sfx: "ding"
+    pause: 0.5
+    text: "Eyes open. Fully charged."
+  - who: "girl"
+    emotion: "shocked"
+    text: "Leo, she cried in the driveway."
+  - who: "boy"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Aura points."
+hashtags: [babies, naptime, parenting, funny]

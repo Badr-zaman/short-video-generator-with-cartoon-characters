@@ -1,0 +1,30 @@
+title: He just discovered his feet
+hook: "WE HAVE FEET?!"
+setting: nursery
+lines:
+  - who: boy
+    emotion: shocked
+    text: Mia. Look down. We have feet.
+  - who: girl
+    emotion: neutral
+    text: Leo, you've had feet your whole life.
+  - who: boy
+    emotion: angry
+    pause: 0.5
+    text: And nobody told me?!
+  - who: girl
+    emotion: smug
+    text: They were in socks.
+  - who: boy
+    emotion: confused
+    pause: 0.7
+    text: Wait. Are they food?
+  - who: girl
+    emotion: neutral
+    pause: 0.5
+    text: Try one.
+  - who: boy
+    emotion: happy
+    shot: zoom
+    text: Mia. I've been carrying snacks this whole time.
+hashtags: [babies, feet, parenting, funny]

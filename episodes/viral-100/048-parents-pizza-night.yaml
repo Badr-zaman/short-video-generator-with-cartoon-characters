@@ -1,0 +1,27 @@
+title: "The babies watch their parents eat pizza while they get peas"
+hook: "THEY'RE EATING PIZZA"
+setting: playroom
+lines:
+  - who: "boy"
+    emotion: "sad"
+    text: "Mia. Look at them."
+  - who: "girl"
+    emotion: "sad"
+    text: "Pizza. Again."
+  - who: "boy"
+    emotion: "angry"
+    text: "And what did we get?"
+  - who: "girl"
+    emotion: "neutral"
+    text: "Mashed peas. Room temperature."
+  - who: "boy"
+    emotion: "angry"
+    pause: 0.6
+    text: "Dad says it's too spicy for us."
+  - who: "girl"
+    emotion: "angry"
+    sfx: "scratch"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "It's cheese, bro. It's literally cheese."
+hashtags: [babies, parentlies, pizza, funny]

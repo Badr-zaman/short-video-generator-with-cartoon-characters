@@ -1,0 +1,29 @@
+title: Leo and Mia issue a formal statement about the peas
+hook: "AN OFFICIAL STATEMENT"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "A statement to Mom and Dad."
+  - who: boy
+    emotion: neutral
+    text: "Earlier today, your peas left the high chair."
+  - who: girl
+    emotion: sad
+    text: "All of them. One at a time."
+  - who: boy
+    emotion: neutral
+    text: "The dog was not involved."
+  - who: girl
+    emotion: smug
+    pause: 0.6
+    text: "The dog was highly involved."
+  - who: boy
+    emotion: sad
+    text: "We are deeply sorry."
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "No cap, we'd do it again."
+hashtags: [babies, vegetables, toddlerlife, funny]

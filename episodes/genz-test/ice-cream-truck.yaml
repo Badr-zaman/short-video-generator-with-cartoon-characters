@@ -1,0 +1,30 @@
+title: The ice cream truck lie
+hook: "MOM LIED TO US"
+setting: nursery
+lines:
+  - who: boy
+    emotion: happy
+    text: Mia! The ice cream truck is outside!
+  - who: girl
+    emotion: neutral
+    pause: 0.5
+    text: Relax. Mom says it only plays music when it's sold out.
+  - who: boy
+    emotion: confused
+    pause: 0.4
+    text: So it's... always sold out?
+  - who: girl
+    emotion: smug
+    sfx: ding
+    text: Every single time.
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.5
+    text: Then why is Mom eating ice cream right now?
+  - who: girl
+    emotion: angry
+    shot: zoom
+    sfxEnd: boom
+    text: Bro. She's been gatekeeping.
+hashtags: [babies, momlies, icecream, funny]

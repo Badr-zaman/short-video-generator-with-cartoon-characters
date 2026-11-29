@@ -1,0 +1,30 @@
+title: Mom picks scrolling over sleeping
+hook: "SLEEP OR SCROLL?"
+setting: night
+lines:
+  - who: girl
+    emotion: neutral
+    text: "We finally fell asleep. Mom has two choices."
+  - who: boy
+    emotion: neutral
+    text: "Go to sleep early…"
+  - who: girl
+    emotion: smug
+    text: "Or scroll in the dark till two in the morning."
+  - who: boy
+    emotion: confused
+    text: "She's so tired, though. Easy choice."
+  - who: girl
+    emotion: laughing
+    pause: 0.5
+    text: "She's yawning at her phone right now."
+  - who: boy
+    emotion: angry
+    sfx: scratch
+    text: "And tomorrow she'll say WE don't sleep?"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "The audacity."
+hashtags: [babies, momlife, bedtime, funny]

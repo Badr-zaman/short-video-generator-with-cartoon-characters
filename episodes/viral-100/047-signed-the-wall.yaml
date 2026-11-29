@@ -1,0 +1,29 @@
+title: "Leo drew on the wall and tries to leave quietly"
+hook: "WHO DREW ON THE WALL?"
+setting: playroom
+lines:
+  - who: "girl"
+    emotion: "shocked"
+    text: "Leo. Mom found the drawing on the wall."
+  - who: "boy"
+    emotion: "neutral"
+    text: "Wow. Who would do that?"
+  - who: "girl"
+    emotion: "angry"
+    text: "She's asking who did it."
+  - who: "boy"
+    emotion: "neutral"
+    sfx: "whoosh"
+    pause: 0.5
+    text: "Anyway. I'm heading out."
+  - who: "girl"
+    emotion: "smug"
+    sfx: "scratch"
+    pause: 0.5
+    text: "Leo, you signed it."
+  - who: "boy"
+    emotion: "shocked"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Rookie mistake. Never sign your art."
+hashtags: [babies, toddlerlife, momlife, funny]

@@ -1,0 +1,27 @@
+title: "Mom says we have a zoo at home"
+hook: "WE HAVE A ZOO AT HOME"
+setting: playroom
+lines:
+  - who: "girl"
+    emotion: "happy"
+    text: "I asked Mom to go to the zoo."
+  - who: "girl"
+    emotion: "angry"
+    text: "She said we have a zoo at home."
+  - who: "boy"
+    emotion: "confused"
+    text: "What animals do we have?"
+  - who: "girl"
+    emotion: "neutral"
+    pause: 0.6
+    text: "The cat."
+  - who: "boy"
+    emotion: "confused"
+    text: "That's one animal."
+  - who: "girl"
+    emotion: "smug"
+    sfx: "scratch"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "And Dad. On the couch. Both asleep."
+hashtags: [babies, momlife, dadlife, funny]

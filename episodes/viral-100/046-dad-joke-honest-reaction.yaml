@@ -1,0 +1,27 @@
+title: "Dad told a joke at breakfast"
+hook: "DAD TOLD A JOKE"
+setting: playroom
+lines:
+  - who: "girl"
+    emotion: "neutral"
+    text: "Dad told a joke at breakfast."
+  - who: "boy"
+    emotion: "happy"
+    text: "Was it funny?"
+  - who: "girl"
+    emotion: "neutral"
+    text: "Why did the cookie see the doctor? It felt crummy."
+  - who: "boy"
+    emotion: "neutral"
+    sfx: "crickets"
+    pause: 0.8
+    text: "My honest reaction."
+  - who: "girl"
+    emotion: "smug"
+    text: "He laughed for two minutes. At his own joke."
+  - who: "boy"
+    emotion: "smug"
+    shot: "zoom"
+    sfxEnd: "boom"
+    text: "Even the cat left the room."
+hashtags: [babies, dadjokes, dadlife, funny]

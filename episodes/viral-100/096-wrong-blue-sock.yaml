@@ -1,0 +1,28 @@
+title: Leo complains about crybabies and gets flipped
+hook: "LEO HAS AN ICK"
+setting: playroom
+lines:
+  - who: boy
+    emotion: angry
+    text: "You know what's an ick? Babies who cry for no reason."
+  - who: girl
+    emotion: smug
+    text: "Go on."
+  - who: boy
+    emotion: neutral
+    text: "Like, use your words."
+  - who: girl
+    emotion: neutral
+    pause: 0.6
+    text: "Leo. You cried this morning because your sock was blue."
+  - who: boy
+    emotion: angry
+    sfx: scratch
+    pause: 0.4
+    text: "It was the wrong blue!"
+  - who: girl
+    emotion: laughing
+    shot: zoom
+    sfxEnd: boom
+    text: "The ick is you, bestie."
+hashtags: [babies, toddlerlife, socks, funny]

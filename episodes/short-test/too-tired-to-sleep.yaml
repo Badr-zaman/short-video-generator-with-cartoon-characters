@@ -1,0 +1,19 @@
+title: He's too tired to sleep
+hook: "TOO TIRED TO SLEEP"
+setting: night
+lines:
+  - who: girl
+    emotion: confused
+    text: Leo, you've been yawning for an hour. Just go to sleep.
+  - who: boy
+    emotion: angry
+    text: I can't! If I sleep, I'll miss stuff!
+  - who: girl
+    emotion: neutral
+    pause: 0.6
+    text: What stuff?
+  - who: boy
+    emotion: crying
+    shot: zoom
+    text: I don't know! That's why I can't sleep!
+hashtags: [babies, bedtime, parenting, funny]

@@ -1,0 +1,25 @@
+title: Grandma brought a big present
+hook: "GRANDMA'S BIG GIFT"
+setting: playroom
+lines:
+  - who: boy
+    emotion: happy
+    text: "Grandma's here! She always brings presents!"
+  - who: girl
+    emotion: happy
+    text: "Big box this time, too."
+  - who: boy
+    emotion: laughing
+    pause: 0.6
+    text: "Opening it… opening it…"
+  - who: girl
+    emotion: confused
+    sfx: scratch
+    pause: 0.4
+    text: "Leo. Is that…"
+  - who: boy
+    emotion: crying
+    shot: zoom
+    sfxEnd: trombone
+    text: "Socks. And a sweater with her face on it."
+hashtags: [babies, grandma, presents, funny]

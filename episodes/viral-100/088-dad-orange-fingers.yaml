@@ -1,0 +1,28 @@
+title: Dad acts casual after eating Mia's cheese puffs
+hook: "DAD IS ACTING SUS"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Dad just walked in whistling."
+  - who: boy
+    emotion: confused
+    text: "Dad doesn't whistle."
+  - who: girl
+    emotion: smug
+    text: "Super casual. Hands in pockets."
+  - who: boy
+    emotion: shocked
+    pause: 0.6
+    text: "Mia. Why are his fingers orange?"
+  - who: girl
+    emotion: angry
+    sfx: scratch
+    pause: 0.4
+    text: "My cheese puffs!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Act casual all you want. The fingers snitched."
+hashtags: [babies, dadlife, snacks, funny]

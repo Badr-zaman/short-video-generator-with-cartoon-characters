@@ -1,0 +1,25 @@
+title: "Leo and Dad nap in the exact same pose"
+hook: "HE COPIED ME?!"
+setting: playroom
+lines:
+  - who: girl
+    emotion: laughing
+    text: "Mom took a picture. You and Dad. Same pose. Mouth open."
+  - who: boy
+    emotion: angry
+    text: "He copied me!"
+  - who: girl
+    emotion: neutral
+    pause: 0.6
+    text: "Leo. He's slept like that for thirty years."
+  - who: boy
+    emotion: shocked
+    sfx: scratch
+    pause: 0.4
+    text: "So I copied HIM?!"
+  - who: girl
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "Mini Dad unlocked. It's over for you."
+hashtags: [babies, dadlife, minime, funny]

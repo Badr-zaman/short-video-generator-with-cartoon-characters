@@ -1,0 +1,29 @@
+title: Dad's trash run takes forty minutes
+hook: "WE GOT HIM"
+setting: playroom
+lines:
+  - who: girl
+    emotion: neutral
+    text: "Dad's been taking out the trash for forty minutes."
+  - who: boy
+    emotion: confused
+    text: "The bin is right there."
+  - who: girl
+    emotion: smug
+    text: "So I looked out the window."
+  - who: boy
+    emotion: shocked
+    pause: 0.5
+    text: "And?"
+  - who: girl
+    emotion: shocked
+    sfx: scratch
+    pause: 0.6
+    text: "He's sitting in the car. In the driveway. Engine off."
+  - who: boy
+    emotion: laughing
+    shot: zoom
+    reaction: smug
+    sfxEnd: boom
+    text: "We got him. Driveway vacation."
+hashtags: [babies, dadlife, caughtin4k, funny]

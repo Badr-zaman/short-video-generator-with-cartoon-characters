@@ -1,0 +1,26 @@
+title: Mia lost main character status to Dad's air fryer
+hook: "REPLACED BY A KITCHEN GADGET"
+setting: playroom
+lines:
+  - who: girl
+    emotion: sad
+    text: "I used to be the main character in this house."
+  - who: boy
+    emotion: confused
+    text: "What happened?"
+  - who: girl
+    emotion: crying
+    pause: 0.6
+    text: "Then Dad bought an air fryer."
+  - who: boy
+    emotion: shocked
+    text: "He talks to it more than us."
+  - who: girl
+    emotion: angry
+    text: "He took eleven photos of chicken nuggets!"
+  - who: boy
+    emotion: smug
+    shot: zoom
+    sfxEnd: boom
+    text: "We lost to a toaster, bestie."
+hashtags: [babies, dadlife, airfryer, funny]

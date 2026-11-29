@@ -1,0 +1,24 @@
+title: "Mia's joke about the garage"
+hook: "DAD'S GARAGE JOKE"
+setting: playroom
+lines:
+  - who: girl
+    emotion: smug
+    text: "Joke. Why does Dad go to the garage for an hour?"
+  - who: boy
+    emotion: happy
+    text: "Why?"
+  - who: girl
+    emotion: neutral
+    pause: 0.6
+    sfx: crickets
+    text: "To be in the garage."
+  - who: boy
+    emotion: confused
+    text: "That's not a joke."
+  - who: girl
+    emotion: sad
+    shot: zoom
+    sfxEnd: boom
+    text: "No. It's a cry for help."
+hashtags: [dadlife, antijoke, babies, funny]
